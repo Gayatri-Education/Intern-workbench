@@ -2,7 +2,7 @@
   <h1>🚀 Intern AI-Coding Workbench</h1>
   <p><em>A multi-tenant, dependency-aware platform orchestrating AI-assisted software engineering.</em></p>
   
-  <a href="https://dbert.online">
+  <a href="https://dbert.in">
     <img src="https://img.shields.io/badge/Developed_under-DBERT_Internship_Program-0052cc?style=for-the-badge" alt="DBERT Internship">
   </a>
   <img src="https://img.shields.io/badge/React-18-blue?style=for-the-badge&logo=react">
@@ -15,7 +15,7 @@
 
 ## 🎓 The DBERT Internship Program
 
-This platform was proudly conceptualized, engineered, and developed under the **[DBERT Internship Program](https://dbert.online)**. 
+This platform was proudly conceptualized, engineered, and developed under the **[DBERT Internship Program](https://dbert.in)**. 
 
 DBERT bridges the critical gap between academic learning and industry-grade software engineering. By empowering emerging tech talent to tackle real-world architecture challenges, the program cultivates innovation, rigorous development standards, and the hands-on experience necessary to build robust, scalable solutions. This Workbench stands as a testament to the high-caliber engineering fostered within the DBERT ecosystem.
 
@@ -249,5 +249,5 @@ Configure OAuth2 and JWT session validation modules.
 ---
 
 <div align="center">
-  <p>Engineered with ❤️ by the <a href="https://dbert.online">DBERT</a> Engineering Team.</p>
+  <p>Engineered with ❤️ by the <a href="https://dbert.in">DBERT</a> Engineering Team.</p>
 </div>
